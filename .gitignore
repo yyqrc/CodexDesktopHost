@@ -1,0 +1,5 @@
+data/
+config.local.json
+.temp/
+node_modules/
+*.log

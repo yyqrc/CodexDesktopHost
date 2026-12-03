@@ -1,0 +1,17 @@
+{
+  "name": "codex-desktop-host",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows Codex Desktop 共享 app-server 底座（供 WC2Codex、Sacha 等本机客户端复用）",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check.js",
+    "doctor": "node src/doctor.js",
+    "status": "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File scripts/status.ps1",
+    "test": "node --test",
+    "verify": "npm run check && npm test"
+  }
+}
